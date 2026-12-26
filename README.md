@@ -6,6 +6,10 @@ A native macOS SwiftUI workspace for FX artists using **Autodesk Flow Production
   <img src="icon/AppIcon-preview.png" width="112" alt="ShotGrid Dashboard icon">
 </p>
 
+<p align="center">
+  <img src="docs/screenshots/ready.png" width="100%" alt="ShotGrid Dashboard — Ready Queue and Details Panel">
+</p>
+
 ## Why?
 
 ShotGrid's web UI is great as a database, but slow and fragmented when you're juggling 20–40 FX shots across Ready, Revisions, Approvals, QC renders, and notes. **ShotGrid Dashboard** talks directly to the ShotGrid REST API v1 in native Swift (`URLSession` + HTTP/2) and turns your daily workflow into a fast, keyboard-first macOS app (~150 MB RAM, instant tab switching, built-in media scrubbing).
@@ -19,6 +23,16 @@ ShotGrid's web UI is great as a database, but slow and fragmented when you're ju
 - **Note Intelligence & Inbox** — Reads notes and replies (optionally enhanced with on-device Apple Intelligence), flags recurring asks, supports starring reviewers, pinning notes, and jumping straight to any shot via `⌘K` Quick Switcher.
 - **Floating Overlay Mode (`--overlay`)** — Toggle the dashboard over any fullscreen Space (e.g. PCoIP / Houdini) with `⌥⌘G`.
 - **Optional Houdini & Batch Run Queue** — Connects to a local or remote studio Houdini bridge for scene setup, playblasting, caching, publishing, QC submission, and batch queuing (plus a `--lite` ShotGrid-only build without Houdini UI).
+
+## Screenshots
+
+| Revisions & Run History | Built-in Media Viewer |
+| :---: | :---: |
+| ![Revisions and Run History](docs/screenshots/revisions.png) | ![Built-in Media Viewer](docs/screenshots/viewer.png) |
+
+| Inbox & Note Threads |
+| :---: |
+| ![Inbox and Note Threads](docs/screenshots/inbox.png) |
 
 ## Try It Immediately (Demo Mode)
 
