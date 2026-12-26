@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+local_config.json
+.build/
+build/
+.DS_Store
+cache/
+logs/
+icon/AppIcon.iconset/
+.build-lite/

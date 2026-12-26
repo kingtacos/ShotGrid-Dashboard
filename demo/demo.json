@@ -1,0 +1,1367 @@
+{
+ "project": "Demo Show",
+ "patch": {
+  "site": "https://example.invalid",
+  "user": "Demo Artist",
+  "sections": [
+   {
+    "id": "ready",
+    "title": "Ready and Waiting",
+    "kind": "task",
+    "grouping": "dueCluster+episode",
+    "items": [
+     {
+      "id": 5000,
+      "entityKind": "Task",
+      "linkType": "Shot",
+      "linkId": 105000,
+      "linkName": "s01_sq010_sh0100",
+      "taskName": "FX",
+      "shading": null,
+      "title": "s01_sq010_sh0100",
+      "subtitle": "Shot \u00b7 FX",
+      "status": "rdy",
+      "statusName": "Ready to Start",
+      "bidDays": 0.5,
+      "due": "2026-09-29",
+      "wipDue": null,
+      "created": null,
+      "episode": "s01_sq010",
+      "shotEpisode": "s01_sq010",
+      "tags": [
+       "dust_burst_a"
+      ],
+      "cutDuration": 80,
+      "cutOrder": null,
+      "taskStatusName": null,
+      "thumb": "demo/thumbs/s01_sq010_sh0100.png",
+      "thumbSource": "fx",
+      "notes": [],
+      "nextStep": {
+       "code": "start",
+       "text": "Overdue: start now",
+       "tone": "warning",
+       "detail": null,
+       "checklist": []
+      }
+     },
+     {
+      "id": 5001,
+      "entityKind": "Task",
+      "linkType": "Shot",
+      "linkId": 105001,
+      "linkName": "s01_sq010_sh0110",
+      "taskName": "FX",
+      "shading": null,
+      "title": "s01_sq010_sh0110",
+      "subtitle": "Shot \u00b7 FX",
+      "status": "ip",
+      "statusName": "In Progress",
+      "bidDays": 0.5,
+      "due": "2026-10-08",
+      "wipDue": null,
+      "created": null,
+      "episode": "s01_sq010",
+      "shotEpisode": "s01_sq010",
+      "tags": [],
+      "cutDuration": 80,
+      "cutOrder": null,
+      "taskStatusName": null,
+      "thumb": "demo/thumbs/s01_sq010_sh0110.png",
+      "thumbSource": "fx",
+      "notes": [],
+      "nextStep": {
+       "code": "submit_playblast",
+       "text": "Overdue: submit playblast",
+       "tone": "warning",
+       "detail": "Latest: sh0110_fx_playblast_v001",
+       "checklist": []
+      }
+     },
+     {
+      "id": 5002,
+      "entityKind": "Task",
+      "linkType": "Asset",
+      "linkId": 105002,
+      "linkName": "comet_trail_a",
+      "taskName": "FX",
+      "shading": {
+       "id": 1,
+       "status": "rdy",
+       "statusName": "Ready to Start"
+      },
+      "title": "comet_trail_a",
+      "subtitle": "Asset \u00b7 FX",
+      "status": "rdy",
+      "statusName": "Ready to Start",
+      "bidDays": 0.5,
+      "due": "2026-09-29",
+      "wipDue": null,
+      "created": null,
+      "episode": null,
+      "shotEpisode": null,
+      "tags": [],
+      "cutDuration": null,
+      "cutOrder": null,
+      "taskStatusName": null,
+      "thumb": "demo/thumbs/comet_trail_a.png",
+      "thumbSource": "fx",
+      "notes": [],
+      "nextStep": {
+       "code": "start",
+       "text": "Overdue: start now",
+       "tone": "warning",
+       "detail": null,
+       "checklist": []
+      }
+     },
+     {
+      "id": 5003,
+      "entityKind": "Task",
+      "linkType": "Shot",
+      "linkId": 105003,
+      "linkName": "s01_sq020_sh0200",
+      "taskName": "FX",
+      "shading": null,
+      "title": "s01_sq020_sh0200",
+      "subtitle": "Shot \u00b7 FX",
+      "status": "ip",
+      "statusName": "In Progress",
+      "bidDays": 0.5,
+      "due": "2026-10-13",
+      "wipDue": null,
+      "created": null,
+      "episode": "s01_sq020",
+      "shotEpisode": "s01_sq020",
+      "tags": [],
+      "cutDuration": 80,
+      "cutOrder": null,
+      "taskStatusName": null,
+      "thumb": "demo/thumbs/s01_sq020_sh0200.png",
+      "thumbSource": "fx",
+      "notes": [
+       {
+        "id": 11,
+        "author": "Riley Park",
+        "created": "2026-10-09T15:00:00+00:00",
+        "content": "Love the timing. Push the secondary sparks a touch brighter.",
+        "version": null,
+        "scope": "task",
+        "forMe": true,
+        "department": "FX",
+        "replies": []
+       }
+      ],
+      "nextStep": {
+       "code": "in_review",
+       "text": "Playblast in review",
+       "tone": "waiting",
+       "detail": "sh0200_fx_playblast_v002 submitted 1 day ago",
+       "checklist": []
+      }
+     },
+     {
+      "id": 5004,
+      "entityKind": "Task",
+      "linkType": "Shot",
+      "linkId": 105004,
+      "linkName": "s01_sq020_sh0210",
+      "taskName": "FX",
+      "shading": null,
+      "title": "s01_sq020_sh0210",
+      "subtitle": "Shot \u00b7 FX",
+      "status": "rdy",
+      "statusName": "Ready to Start",
+      "bidDays": 0.5,
+      "due": "2026-10-14",
+      "wipDue": null,
+      "created": null,
+      "episode": "s01_sq020",
+      "shotEpisode": "s01_sq020",
+      "tags": [],
+      "cutDuration": 80,
+      "cutOrder": null,
+      "taskStatusName": null,
+      "thumb": "demo/thumbs/s01_sq020_sh0210.png",
+      "thumbSource": "fx",
+      "notes": [],
+      "nextStep": {
+       "code": "start",
+       "text": "Start work",
+       "tone": "action",
+       "detail": null,
+       "checklist": []
+      }
+     },
+     {
+      "id": 5005,
+      "entityKind": "Task",
+      "linkType": "Shot",
+      "linkId": 105005,
+      "linkName": "s01_sq020_sh0220",
+      "taskName": "FX",
+      "shading": null,
+      "title": "s01_sq020_sh0220",
+      "subtitle": "Shot \u00b7 FX",
+      "status": "wtg",
+      "statusName": "Waiting to Start",
+      "bidDays": 0.5,
+      "due": "2026-10-20",
+      "wipDue": null,
+      "created": null,
+      "episode": "s01_sq020",
+      "shotEpisode": "s01_sq020",
+      "tags": [],
+      "cutDuration": 80,
+      "cutOrder": null,
+      "taskStatusName": null,
+      "thumb": "demo/thumbs/s01_sq020_sh0220.png",
+      "thumbSource": "fx",
+      "notes": [],
+      "nextStep": {
+       "code": "wait_upstream",
+       "text": "Waiting on upstream",
+       "tone": "blocked",
+       "detail": "animation (In Progress)",
+       "checklist": []
+      }
+     },
+     {
+      "id": 5006,
+      "entityKind": "Task",
+      "linkType": "Asset",
+      "linkId": 105006,
+      "linkName": "ember_swirl_b",
+      "taskName": "FX",
+      "shading": {
+       "id": 2,
+       "status": "fin",
+       "statusName": "Final"
+      },
+      "title": "ember_swirl_b",
+      "subtitle": "Asset \u00b7 FX",
+      "status": "rdy",
+      "statusName": "Ready to Start",
+      "bidDays": 0.5,
+      "due": "2026-11-10",
+      "wipDue": null,
+      "created": null,
+      "episode": null,
+      "shotEpisode": null,
+      "tags": [],
+      "cutDuration": null,
+      "cutOrder": null,
+      "taskStatusName": null,
+      "thumb": "demo/thumbs/ember_swirl_b.png",
+      "thumbSource": "fx",
+      "notes": [],
+      "nextStep": {
+       "code": "start",
+       "text": "Start work",
+       "tone": "action",
+       "detail": null,
+       "checklist": []
+      }
+     },
+     {
+      "id": 5007,
+      "entityKind": "Task",
+      "linkType": "Shot",
+      "linkId": 105007,
+      "linkName": "s01_sq030_sh0300",
+      "taskName": "FX",
+      "shading": null,
+      "title": "s01_sq030_sh0300",
+      "subtitle": "Shot \u00b7 FX",
+      "status": "rdy",
+      "statusName": "Ready to Start",
+      "bidDays": 0.5,
+      "due": null,
+      "wipDue": null,
+      "created": null,
+      "episode": "s01_sq030",
+      "shotEpisode": "s01_sq030",
+      "tags": [],
+      "cutDuration": 80,
+      "cutOrder": null,
+      "taskStatusName": null,
+      "thumb": "demo/thumbs/s01_sq030_sh0300.png",
+      "thumbSource": "fx",
+      "notes": [],
+      "nextStep": {
+       "code": "start",
+       "text": "Start work",
+       "tone": "action",
+       "detail": null,
+       "checklist": []
+      }
+     }
+    ]
+   },
+   {
+    "id": "pendingReview",
+    "title": "Pending Review",
+    "kind": "version",
+    "grouping": "episode",
+    "items": [
+     {
+      "id": 5012,
+      "entityKind": "Version",
+      "linkType": "Shot",
+      "linkId": 105012,
+      "linkName": "s01_sq020_sh0200",
+      "taskName": null,
+      "shading": null,
+      "title": "s01_sq020_sh0200_fx_playblast_v002",
+      "subtitle": "s01_sq020_sh0200",
+      "status": "prew",
+      "statusName": "Pending Review",
+      "bidDays": null,
+      "due": null,
+      "wipDue": null,
+      "created": "2026-10-10T15:00:00+00:00",
+      "episode": "s01_sq020",
+      "shotEpisode": "s01_sq020",
+      "tags": [],
+      "cutDuration": null,
+      "cutOrder": null,
+      "taskStatusName": "In Progress",
+      "thumb": "demo/thumbs/s01_sq020_sh0200.png",
+      "thumbSource": "version",
+      "nextStep": {
+       "code": "wait_review",
+       "text": "Waiting on review",
+       "tone": "waiting",
+       "detail": "Submitted 1 day ago",
+       "checklist": []
+      },
+      "notes": [
+       {
+        "id": 5012,
+        "author": "Riley Park",
+        "created": "2026-10-09T15:00:00+00:00",
+        "content": "Timing reads well; tighten the fade at the end.",
+        "version": "s01_sq020_sh0200_fx_playblast_v002",
+        "scope": "task",
+        "forMe": true,
+        "department": "FX",
+        "replies": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "revisions",
+    "title": "Revisions",
+    "kind": "task",
+    "grouping": "dueCluster",
+    "items": [
+     {
+      "id": 5008,
+      "entityKind": "Task",
+      "linkType": "Shot",
+      "linkId": 105008,
+      "linkName": "s01_sq010_sh0140",
+      "taskName": "FX",
+      "shading": null,
+      "title": "s01_sq010_sh0140",
+      "subtitle": "Shot \u00b7 FX",
+      "status": "revs",
+      "statusName": "Revisions",
+      "bidDays": 0.5,
+      "due": "2026-09-21",
+      "wipDue": null,
+      "created": null,
+      "episode": "s01_sq010",
+      "shotEpisode": "s01_sq010",
+      "tags": [],
+      "cutDuration": 80,
+      "cutOrder": null,
+      "taskStatusName": null,
+      "thumb": "demo/thumbs/s01_sq010_sh0140.png",
+      "thumbSource": "fx",
+      "notes": [
+       {
+        "id": 21,
+        "author": "Jordan Lee",
+        "created": "2026-10-06T15:00:00+00:00",
+        "content": "Smoke reads too dense in the first 20 frames, thin it out. Slow the drift a touch. Keep the rim light from v002.",
+        "version": null,
+        "scope": "task",
+        "forMe": true,
+        "department": "FX",
+        "replies": [
+         {
+          "author": "Sam Okafor",
+          "created": "2026-10-06T19:48:00+00:00",
+          "content": "Will do, sending a v003 tomorrow."
+         }
+        ]
+       },
+       {
+        "id": 22,
+        "author": "Morgan Diaz",
+        "created": "2026-10-02T15:00:00+00:00",
+        "content": "Camera moved in layout; please re-check the framing.",
+        "version": null,
+        "scope": "task",
+        "forMe": false,
+        "department": "layout",
+        "replies": []
+       }
+      ],
+      "nextStep": {
+       "code": "kickback_revs",
+       "text": "Address notes and resubmit",
+       "tone": "warning",
+       "detail": "2 notes",
+       "checklist": []
+      }
+     },
+     {
+      "id": 5009,
+      "entityKind": "Task",
+      "linkType": "Shot",
+      "linkId": 105009,
+      "linkName": "s01_sq020_sh0230",
+      "taskName": "FX",
+      "shading": null,
+      "title": "s01_sq020_sh0230",
+      "subtitle": "Shot \u00b7 FX",
+      "status": "techkb",
+      "statusName": "Tech Kickback",
+      "bidDays": 0.5,
+      "due": "2026-10-05",
+      "wipDue": null,
+      "created": null,
+      "episode": "s01_sq020",
+      "shotEpisode": "s01_sq020",
+      "tags": [],
+      "cutDuration": 80,
+      "cutOrder": null,
+      "taskStatusName": null,
+      "thumb": "demo/thumbs/s01_sq020_sh0230.png",
+      "thumbSource": "fx",
+      "notes": [
+       {
+        "id": 23,
+        "author": "Sam Okafor",
+        "created": "2026-10-08T15:00:00+00:00",
+        "content": "Cache is missing the last 4 frames.",
+        "version": null,
+        "scope": "task",
+        "forMe": true,
+        "department": "FX",
+        "replies": []
+       }
+      ],
+      "nextStep": {
+       "code": "kickback_techkb",
+       "text": "Fix tech kickback and resubmit",
+       "tone": "warning",
+       "detail": "1 note",
+       "checklist": []
+      }
+     },
+     {
+      "id": 5010,
+      "entityKind": "Task",
+      "linkType": "Shot",
+      "linkId": 105010,
+      "linkName": "s01_sq030_sh0310",
+      "taskName": "FX",
+      "shading": null,
+      "title": "s01_sq030_sh0310",
+      "subtitle": "Shot \u00b7 FX",
+      "status": "revs",
+      "statusName": "Revisions",
+      "bidDays": 0.5,
+      "due": "2026-10-15",
+      "wipDue": null,
+      "created": null,
+      "episode": "s01_sq030",
+      "shotEpisode": "s01_sq030",
+      "tags": [],
+      "cutDuration": 80,
+      "cutOrder": null,
+      "taskStatusName": null,
+      "thumb": "demo/thumbs/s01_sq030_sh0310.png",
+      "thumbSource": "fx",
+      "notes": [
+       {
+        "id": 24,
+        "author": "Riley Park",
+        "created": "2026-10-09T15:00:00+00:00",
+        "content": "Slow the debris down ~20%.",
+        "version": null,
+        "scope": "task",
+        "forMe": true,
+        "department": "FX",
+        "replies": []
+       }
+      ],
+      "nextStep": {
+       "code": "resubmitted",
+       "text": "Resubmitted: awaiting review",
+       "tone": "waiting",
+       "detail": "sh0310_fx_playblast_v004 2 hours ago",
+       "checklist": []
+      }
+     },
+     {
+      "id": 5011,
+      "entityKind": "Task",
+      "linkType": "Asset",
+      "linkId": 105011,
+      "linkName": "lantern_glow_a",
+      "taskName": "FX",
+      "shading": null,
+      "title": "lantern_glow_a",
+      "subtitle": "Asset \u00b7 FX",
+      "status": "dr-ret",
+      "statusName": "Director Retake",
+      "bidDays": 0.5,
+      "due": "2026-10-09",
+      "wipDue": null,
+      "created": null,
+      "episode": null,
+      "shotEpisode": null,
+      "tags": [],
+      "cutDuration": null,
+      "cutOrder": null,
+      "taskStatusName": null,
+      "thumb": "demo/thumbs/lantern_glow_a.png",
+      "thumbSource": "fx",
+      "notes": [
+       {
+        "id": 25,
+        "author": "Riley Park",
+        "created": "2026-10-10T15:00:00+00:00",
+        "content": "Director: warmer core, softer falloff.",
+        "version": null,
+        "scope": "task",
+        "forMe": true,
+        "department": "FX",
+        "replies": []
+       }
+      ],
+      "nextStep": {
+       "code": "kickback_dr_ret",
+       "text": "Address director retake and resubmit",
+       "tone": "warning",
+       "detail": "1 note",
+       "checklist": []
+      }
+     }
+    ]
+   },
+   {
+    "id": "pendingTech",
+    "title": "Pending Tech",
+    "kind": "task",
+    "grouping": "dueDate",
+    "items": [
+     {
+      "id": 5013,
+      "entityKind": "Task",
+      "linkType": "Shot",
+      "linkId": 105013,
+      "linkName": "s01_sq040_sh0400",
+      "taskName": "FX",
+      "shading": null,
+      "title": "s01_sq040_sh0400",
+      "subtitle": "Shot \u00b7 FX",
+      "status": "ptech",
+      "statusName": "Pending Tech",
+      "bidDays": 0.5,
+      "due": "2026-10-10",
+      "wipDue": null,
+      "created": null,
+      "episode": "s01_sq040",
+      "shotEpisode": "s01_sq040",
+      "tags": [],
+      "cutDuration": 80,
+      "cutOrder": null,
+      "taskStatusName": null,
+      "thumb": "demo/thumbs/s01_sq040_sh0400.png",
+      "thumbSource": "fx",
+      "notes": [
+       {
+        "id": 26,
+        "author": "Sam Okafor",
+        "created": "2026-10-10T15:00:00+00:00",
+        "content": "Checking memory on the sim farm, should be cleared today.",
+        "version": null,
+        "scope": "task",
+        "forMe": true,
+        "department": "FX",
+        "replies": []
+       }
+      ],
+      "nextStep": {
+       "code": "tech_check",
+       "text": "Waiting on tech check",
+       "tone": "waiting",
+       "detail": null,
+       "checklist": []
+      }
+     }
+    ]
+   },
+   {
+    "id": "approvals",
+    "title": "Approvals",
+    "kind": "version",
+    "grouping": "status+episode",
+    "items": [
+     {
+      "id": 5014,
+      "entityKind": "Version",
+      "linkType": "Shot",
+      "linkId": 105014,
+      "linkName": "s01_sq010_sh0120",
+      "taskName": null,
+      "shading": null,
+      "title": "s01_sq010_sh0120_fx_playblast_v003",
+      "subtitle": "s01_sq010_sh0120",
+      "status": "dpr",
+      "statusName": "Director Approved",
+      "bidDays": null,
+      "due": null,
+      "wipDue": null,
+      "created": "2026-10-07T15:00:00+00:00",
+      "episode": "s01_sq010",
+      "shotEpisode": "s01_sq010",
+      "tags": [],
+      "cutDuration": null,
+      "cutOrder": null,
+      "taskStatusName": "Internal Approved",
+      "thumb": "demo/thumbs/s01_sq010_sh0120.png",
+      "thumbSource": "version",
+      "nextStep": {
+       "code": "send_qc",
+       "text": "Send QC render",
+       "tone": "action",
+       "detail": "Caches 2/2 published",
+       "checklist": [
+        {
+         "label": "dust_burst_a",
+         "state": "ok",
+         "detail": "Published v002 3 days ago",
+         "kind": "cache"
+        },
+        {
+         "label": "debris_fine_a",
+         "state": "ok",
+         "detail": "Published v001 3 days ago",
+         "kind": "cache"
+        }
+       ]
+      },
+      "notes": [
+       {
+        "id": 5014,
+        "author": "Sam Okafor",
+        "created": "2026-10-06T15:00:00+00:00",
+        "content": "Timing reads well; tighten the fade at the end.",
+        "version": "s01_sq010_sh0120_fx_playblast_v003",
+        "scope": "task",
+        "forMe": true,
+        "department": "FX",
+        "replies": []
+       }
+      ]
+     },
+     {
+      "id": 5015,
+      "entityKind": "Version",
+      "linkType": "Shot",
+      "linkId": 105015,
+      "linkName": "s01_sq010_sh0130",
+      "taskName": null,
+      "shading": null,
+      "title": "s01_sq010_sh0130_fx_playblast_v002",
+      "subtitle": "s01_sq010_sh0130",
+      "status": "dpr",
+      "statusName": "Director Approved",
+      "bidDays": null,
+      "due": null,
+      "wipDue": null,
+      "created": "2026-10-09T15:00:00+00:00",
+      "episode": "s01_sq010",
+      "shotEpisode": "s01_sq010",
+      "tags": [],
+      "cutDuration": null,
+      "cutOrder": null,
+      "taskStatusName": "Internal Approved",
+      "thumb": "demo/thumbs/s01_sq010_sh0130.png",
+      "thumbSource": "version",
+      "nextStep": {
+       "code": "publish_caches",
+       "text": "Publish caches",
+       "tone": "action",
+       "detail": "Caches 1/2 \u00b7 missing sparks_b",
+       "checklist": [
+        {
+         "label": "dust_burst_a",
+         "state": "ok",
+         "detail": "Published v001 2 days ago",
+         "kind": "cache"
+        },
+        {
+         "label": "sparks_b",
+         "state": "missing",
+         "detail": "Not published yet",
+         "kind": "cache"
+        },
+        {
+         "label": "smoke_puff_a",
+         "state": "extra",
+         "detail": "Published v001 2 days ago, but not tagged on the task. Check the tags or the publish name",
+         "kind": "cache"
+        }
+       ]
+      },
+      "notes": [
+       {
+        "id": 5015,
+        "author": "Morgan Diaz",
+        "created": "2026-10-08T15:00:00+00:00",
+        "content": "Timing reads well; tighten the fade at the end.",
+        "version": "s01_sq010_sh0130_fx_playblast_v002",
+        "scope": "task",
+        "forMe": true,
+        "department": "FX",
+        "replies": []
+       }
+      ]
+     },
+     {
+      "id": 5016,
+      "entityKind": "Version",
+      "linkType": "Shot",
+      "linkId": 105016,
+      "linkName": "s01_sq020_sh0240",
+      "taskName": null,
+      "shading": null,
+      "title": "s01_sq020_sh0240_fx_playblast_v002",
+      "subtitle": "s01_sq020_sh0240",
+      "status": "dpr",
+      "statusName": "Director Approved",
+      "bidDays": null,
+      "due": null,
+      "wipDue": null,
+      "created": "2026-10-06T15:00:00+00:00",
+      "episode": "s01_sq020",
+      "shotEpisode": "s01_sq020",
+      "tags": [],
+      "cutDuration": null,
+      "cutOrder": null,
+      "taskStatusName": "Internal Approved",
+      "thumb": "demo/thumbs/s01_sq020_sh0240.png",
+      "thumbSource": "version",
+      "nextStep": {
+       "code": "qc_waiting",
+       "text": "QC submitted: awaiting final",
+       "tone": "waiting",
+       "detail": "sh0240_fx_qcrender_v001 \u00b7 1 day ago",
+       "checklist": [
+        {
+         "label": "Submitted, waiting for review",
+         "state": "info",
+         "detail": "sh0240_fx_qcrender_v001 \u00b7 1 day ago",
+         "kind": "qc"
+        },
+        {
+         "label": "glass_shatter_a",
+         "state": "stale",
+         "detail": "Published v001 30 days ago, before the approved playblast. May need republishing",
+         "kind": "cache"
+        }
+       ]
+      },
+      "notes": [
+       {
+        "id": 5016,
+        "author": "Riley Park",
+        "created": "2026-10-05T15:00:00+00:00",
+        "content": "Timing reads well; tighten the fade at the end.",
+        "version": "s01_sq020_sh0240_fx_playblast_v002",
+        "scope": "task",
+        "forMe": true,
+        "department": "FX",
+        "replies": []
+       }
+      ]
+     },
+     {
+      "id": 5017,
+      "entityKind": "Version",
+      "linkType": "Shot",
+      "linkId": 105017,
+      "linkName": "s01_sq030_sh0320",
+      "taskName": null,
+      "shading": null,
+      "title": "s01_sq030_sh0320_fx_playblast_v002",
+      "subtitle": "s01_sq030_sh0320",
+      "status": "adapr",
+      "statusName": "AD Approved",
+      "bidDays": null,
+      "due": null,
+      "wipDue": null,
+      "created": "2026-10-10T15:00:00+00:00",
+      "episode": "s01_sq030",
+      "shotEpisode": "s01_sq030",
+      "tags": [],
+      "cutDuration": null,
+      "cutOrder": null,
+      "taskStatusName": "Internal Approved",
+      "thumb": "demo/thumbs/s01_sq030_sh0320.png",
+      "thumbSource": "version",
+      "nextStep": {
+       "code": "send_qc_optional",
+       "text": "Optional: send QC render",
+       "tone": "optional",
+       "detail": "Waiting on director \u00b7 Caches 1/1 published",
+       "checklist": [
+        {
+         "label": "rain_sheet_a",
+         "state": "ok",
+         "detail": "Published v002 1 day ago",
+         "kind": "cache"
+        }
+       ]
+      },
+      "notes": [
+       {
+        "id": 5017,
+        "author": "Jordan Lee",
+        "created": "2026-10-09T15:00:00+00:00",
+        "content": "Timing reads well; tighten the fade at the end.",
+        "version": "s01_sq030_sh0320_fx_playblast_v002",
+        "scope": "task",
+        "forMe": true,
+        "department": "FX",
+        "replies": []
+       }
+      ]
+     },
+     {
+      "id": 5018,
+      "entityKind": "Version",
+      "linkType": "Asset",
+      "linkId": 105018,
+      "linkName": "frost_bloom_a",
+      "taskName": null,
+      "shading": null,
+      "title": "frost_bloom_a_fx_playblast_v002",
+      "subtitle": "frost_bloom_a",
+      "status": "dpr",
+      "statusName": "Director Approved",
+      "bidDays": null,
+      "due": null,
+      "wipDue": null,
+      "created": "2026-10-05T15:00:00+00:00",
+      "episode": null,
+      "shotEpisode": null,
+      "tags": [],
+      "cutDuration": null,
+      "cutOrder": null,
+      "taskStatusName": "Internal Approved",
+      "thumb": "demo/thumbs/frost_bloom_a.png",
+      "thumbSource": "version",
+      "nextStep": {
+       "code": "flip_final",
+       "text": "Flip task status to Final",
+       "tone": "action",
+       "detail": "Manual step; assets have no QC",
+       "checklist": []
+      },
+      "notes": [
+       {
+        "id": 5018,
+        "author": "Sam Okafor",
+        "created": "2026-10-04T15:00:00+00:00",
+        "content": "Timing reads well; tighten the fade at the end.",
+        "version": "frost_bloom_a_fx_playblast_v002",
+        "scope": "task",
+        "forMe": true,
+        "department": "FX",
+        "replies": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "id": 900,
+    "subject": "Riley Park's note on s01_sq010_sh0140",
+    "content": "Smoke reads too dense in the first 20 frames, thin it out.",
+    "author": "Riley Park",
+    "created": "2026-10-11T12:36:00+00:00",
+    "links": [
+     "s01_sq010_sh0140"
+    ],
+    "replies": 1,
+    "playlist": null,
+    "status": "opn",
+    "entity": {
+     "type": "Shot",
+     "id": 1,
+     "name": "s01_sq010_sh0140",
+     "thumb": "demo/thumbs/s01_sq010_sh0140.png"
+    },
+    "version": {
+     "type": "Version",
+     "id": 2,
+     "name": "s01_sq010_sh0140_fx_playblast_v002",
+     "thumb": null
+    },
+    "thread": [
+     {
+      "author": "Sam Okafor",
+      "created": "2026-10-11T13:48:00+00:00",
+      "content": "Thinning it now."
+     }
+    ]
+   },
+   {
+    "id": 1000000001,
+    "kind": "status",
+    "subject": "Morgan Diaz changed the status of this Version",
+    "content": "Pending Review \u2192 Director Approved",
+    "author": "Morgan Diaz",
+    "created": "2026-10-11T10:12:00+00:00",
+    "activity": "2026-10-11T10:12:00+00:00",
+    "links": [
+     "s01_sq020_sh0200",
+     "s01_sq020_sh0200_fx_playblast_v002"
+    ],
+    "replies": 0,
+    "playlist": null,
+    "status": null,
+    "statusFrom": "prew",
+    "statusTo": "dpr",
+    "target": {
+     "type": "Version",
+     "id": 3,
+     "name": "s01_sq020_sh0200_fx_playblast_v002",
+     "thumb": null
+    },
+    "entity": {
+     "type": "Shot",
+     "id": 1,
+     "name": "s01_sq020_sh0200",
+     "thumb": "demo/thumbs/s01_sq020_sh0200.png"
+    },
+    "version": {
+     "type": "Version",
+     "id": 3,
+     "name": "s01_sq020_sh0200_fx_playblast_v002",
+     "thumb": null
+    }
+   },
+   {
+    "id": 901,
+    "subject": "Morgan Diaz's note on s01_sq020_sh0200",
+    "content": "Nice! Approved for the director session.",
+    "author": "Morgan Diaz",
+    "created": "2026-10-11T05:24:00+00:00",
+    "links": [
+     "s01_sq020_sh0200"
+    ],
+    "replies": 0,
+    "playlist": null,
+    "status": "opn",
+    "entity": {
+     "type": "Shot",
+     "id": 1,
+     "name": "s01_sq020_sh0200",
+     "thumb": "demo/thumbs/s01_sq020_sh0200.png"
+    },
+    "version": {
+     "type": "Version",
+     "id": 2,
+     "name": "s01_sq020_sh0200_fx_playblast_v002",
+     "thumb": null
+    }
+   },
+   {
+    "id": 2000000001,
+    "kind": "version",
+    "subject": "Jordan Lee created a Version on this Shot",
+    "content": "s01_sq010_sh0120_fx_playblast_v004",
+    "author": "Jordan Lee",
+    "created": "2026-10-10T17:24:00+00:00",
+    "activity": "2026-10-10T17:24:00+00:00",
+    "links": [
+     "s01_sq010_sh0120"
+    ],
+    "replies": 0,
+    "playlist": null,
+    "status": null,
+    "entity": {
+     "type": "Shot",
+     "id": 1,
+     "name": "s01_sq010_sh0120",
+     "thumb": "demo/thumbs/s01_sq010_sh0120.png"
+    },
+    "version": {
+     "type": "Version",
+     "id": 4,
+     "name": "s01_sq010_sh0120_fx_playblast_v004",
+     "thumb": null
+    }
+   },
+   {
+    "id": 902,
+    "subject": "Jordan Lee's note on s01_sq010_sh0120",
+    "content": "QC passed on lighting side, FX looks good.",
+    "author": "Jordan Lee",
+    "created": "2026-10-10T10:12:00+00:00",
+    "links": [
+     "s01_sq010_sh0120"
+    ],
+    "replies": 0,
+    "playlist": null,
+    "status": "opn",
+    "entity": {
+     "type": "Shot",
+     "id": 1,
+     "name": "s01_sq010_sh0120",
+     "thumb": "demo/thumbs/s01_sq010_sh0120.png"
+    },
+    "version": {
+     "type": "Version",
+     "id": 2,
+     "name": "s01_sq010_sh0120_fx_playblast_v002",
+     "thumb": null
+    }
+   },
+   {
+    "id": 903,
+    "subject": "Sam Okafor's note on lantern_glow_a",
+    "content": "Director: warmer core, softer falloff.",
+    "author": "Sam Okafor",
+    "created": "2026-10-10T03:00:00+00:00",
+    "links": [
+     "lantern_glow_a"
+    ],
+    "replies": 0,
+    "playlist": null,
+    "status": "opn",
+    "entity": {
+     "type": "Shot",
+     "id": 1,
+     "name": "lantern_glow_a",
+     "thumb": "demo/thumbs/lantern_glow_a.png"
+    },
+    "version": {
+     "type": "Version",
+     "id": 2,
+     "name": "lantern_glow_a_fx_playblast_v002",
+     "thumb": null
+    }
+   },
+   {
+    "id": 904,
+    "subject": "Riley Park's note on s01_sq030_sh0310",
+    "content": "Slow the debris down ~20%.",
+    "author": "Riley Park",
+    "created": "2026-10-09T07:48:00+00:00",
+    "links": [
+     "s01_sq030_sh0310"
+    ],
+    "replies": 0,
+    "playlist": null,
+    "status": "opn",
+    "entity": {
+     "type": "Shot",
+     "id": 1,
+     "name": "s01_sq030_sh0310",
+     "thumb": "demo/thumbs/s01_sq030_sh0310.png"
+    },
+    "version": {
+     "type": "Version",
+     "id": 2,
+     "name": "s01_sq030_sh0310_fx_playblast_v002",
+     "thumb": null
+    }
+   },
+   {
+    "id": 905,
+    "subject": "Morgan Diaz's note on s01_sq020_sh0230",
+    "content": "Cache is missing the last 4 frames.",
+    "author": "Morgan Diaz",
+    "created": "2026-10-08T15:00:00+00:00",
+    "links": [
+     "s01_sq020_sh0230"
+    ],
+    "replies": 0,
+    "playlist": null,
+    "status": "opn",
+    "entity": {
+     "type": "Shot",
+     "id": 1,
+     "name": "s01_sq020_sh0230",
+     "thumb": "demo/thumbs/s01_sq020_sh0230.png"
+    },
+    "version": {
+     "type": "Version",
+     "id": 2,
+     "name": "s01_sq020_sh0230_fx_playblast_v002",
+     "thumb": null
+    }
+   }
+  ],
+  "apiCalls": 0
+ },
+ "shotMedia": {
+  "entityType": "Shot",
+  "entityId": 1,
+  "tracks": [
+   "Animation",
+   "FX",
+   "FX QC"
+  ],
+  "versions": [
+   {
+    "id": 70001,
+    "code": "s01_sq010_sh0140_anm_v002",
+    "track": "Animation",
+    "task": "Animation",
+    "status": "prew",
+    "statusName": "Pending Review",
+    "created": "2026-10-09T15:00:00+00:00",
+    "author": "Sam Okafor",
+    "thumb": "demo/thumbs/s01_sq010_sh0140.png",
+    "kind": "movie",
+    "mediaURL": "demo/media/s01_sq010_sh0140_anm_v002.mp4",
+    "fps": 24,
+    "frames": 48,
+    "firstFrame": 1001,
+    "notes": [
+     {
+      "id": 70001,
+      "author": "Morgan Diaz",
+      "created": "2026-10-10T03:00:00+00:00",
+      "content": "Animation v002: reads well, small pop at f1012-1020",
+      "replies": 0
+     }
+    ]
+   },
+   {
+    "id": 70002,
+    "code": "s01_sq010_sh0140_anm_v001",
+    "track": "Animation",
+    "task": "Animation",
+    "status": "revs",
+    "statusName": "Revisions",
+    "created": "2026-10-10T15:00:00+00:00",
+    "author": "Jordan Lee",
+    "thumb": "demo/thumbs/s01_sq010_sh0140.png",
+    "kind": "movie",
+    "mediaURL": "demo/media/s01_sq010_sh0140_anm_v001.mp4",
+    "fps": 24,
+    "frames": 48,
+    "firstFrame": 1001,
+    "notes": [
+     {
+      "id": 70002,
+      "author": "Sam Okafor",
+      "created": "2026-10-11T03:00:00+00:00",
+      "content": "Animation v001: timing feels late",
+      "replies": 0
+     }
+    ]
+   },
+   {
+    "id": 70003,
+    "code": "s01_sq010_sh0140_fx_v003",
+    "track": "FX",
+    "task": "FX",
+    "status": "prew",
+    "statusName": "Pending Review",
+    "created": "2026-10-08T15:00:00+00:00",
+    "author": "Morgan Diaz",
+    "thumb": "demo/thumbs/s01_sq010_sh0140.png",
+    "kind": "movie",
+    "mediaURL": "demo/media/s01_sq010_sh0140_fx_v003.mp4",
+    "fps": 24,
+    "frames": 48,
+    "firstFrame": 1001,
+    "notes": [
+     {
+      "id": 70003,
+      "author": "Riley Park",
+      "created": "2026-10-09T03:00:00+00:00",
+      "content": "FX v003: reads well, small pop at f1012-1020",
+      "replies": 0
+     }
+    ]
+   },
+   {
+    "id": 70004,
+    "code": "s01_sq010_sh0140_fx_v002",
+    "track": "FX",
+    "task": "FX",
+    "status": "revs",
+    "statusName": "Revisions",
+    "created": "2026-10-09T15:00:00+00:00",
+    "author": "Sam Okafor",
+    "thumb": "demo/thumbs/s01_sq010_sh0140.png",
+    "kind": "movie",
+    "mediaURL": "demo/media/s01_sq010_sh0140_fx_v002.mp4",
+    "fps": 24,
+    "frames": 48,
+    "firstFrame": 1001,
+    "notes": [
+     {
+      "id": 70004,
+      "author": "Morgan Diaz",
+      "created": "2026-10-10T03:00:00+00:00",
+      "content": "FX v002: timing feels late",
+      "replies": 0
+     }
+    ]
+   },
+   {
+    "id": 70005,
+    "code": "s01_sq010_sh0140_fx_v001",
+    "track": "FX",
+    "task": "FX",
+    "status": "revs",
+    "statusName": "Revisions",
+    "created": "2026-10-10T15:00:00+00:00",
+    "author": "Jordan Lee",
+    "thumb": "demo/thumbs/s01_sq010_sh0140.png",
+    "kind": "movie",
+    "mediaURL": "demo/media/s01_sq010_sh0140_fx_v001.mp4",
+    "fps": 24,
+    "frames": 48,
+    "firstFrame": 1001,
+    "notes": [
+     {
+      "id": 70005,
+      "author": "Sam Okafor",
+      "created": "2026-10-11T03:00:00+00:00",
+      "content": "FX v001: timing feels late",
+      "replies": 0
+     }
+    ]
+   },
+   {
+    "id": 70006,
+    "code": "s01_sq010_sh0140_qc_v001",
+    "track": "FX QC",
+    "task": "FX QC",
+    "status": "prew",
+    "statusName": "Pending Review",
+    "created": "2026-10-10T15:00:00+00:00",
+    "author": "Jordan Lee",
+    "thumb": "demo/thumbs/s01_sq010_sh0140.png",
+    "kind": "movie",
+    "mediaURL": "demo/media/s01_sq010_sh0140_qc_v001.mp4",
+    "fps": 24,
+    "frames": 48,
+    "firstFrame": 1001,
+    "notes": [
+     {
+      "id": 70006,
+      "author": "Sam Okafor",
+      "created": "2026-10-11T03:00:00+00:00",
+      "content": "QC Renders v001: reads well, small pop at f1012-1020",
+      "replies": 0
+     }
+    ]
+   }
+  ]
+ },
+ "assetMedia": {
+  "entityType": "Asset",
+  "entityId": 1,
+  "tracks": [
+   "Design"
+  ],
+  "versions": [
+   {
+    "id": 70001,
+    "code": "comet_trail_a_design_v003",
+    "track": "Design",
+    "task": "Design",
+    "status": "prew",
+    "statusName": "Pending Review",
+    "created": "2026-10-10T15:00:00+00:00",
+    "author": "Morgan Diaz",
+    "thumb": "demo/thumbs/comet_trail_a.png",
+    "kind": "image",
+    "mediaURL": "demo/media/comet_trail_a_design_v003.png",
+    "fps": 24,
+    "frames": null,
+    "firstFrame": null,
+    "notes": [
+     {
+      "id": 70001,
+      "author": "Riley Park",
+      "created": "2026-10-11T15:00:00+00:00",
+      "content": "Design v003: love it",
+      "replies": 0
+     }
+    ]
+   },
+   {
+    "id": 70002,
+    "code": "comet_trail_a_design_v002",
+    "track": "Design",
+    "task": "Design",
+    "status": "revs",
+    "statusName": "Revisions",
+    "created": "2026-10-07T15:00:00+00:00",
+    "author": "Morgan Diaz",
+    "thumb": "demo/thumbs/comet_trail_a.png",
+    "kind": "image",
+    "mediaURL": "demo/media/comet_trail_a_design_v002.png",
+    "fps": 24,
+    "frames": null,
+    "firstFrame": null,
+    "notes": [
+     {
+      "id": 70002,
+      "author": "Riley Park",
+      "created": "2026-10-08T15:00:00+00:00",
+      "content": "Design v002: push the colour further",
+      "replies": 0
+     }
+    ]
+   },
+   {
+    "id": 70003,
+    "code": "comet_trail_a_design_v001",
+    "track": "Design",
+    "task": "Design",
+    "status": "revs",
+    "statusName": "Revisions",
+    "created": "2026-10-04T15:00:00+00:00",
+    "author": "Morgan Diaz",
+    "thumb": "demo/thumbs/comet_trail_a.png",
+    "kind": "image",
+    "mediaURL": "demo/media/comet_trail_a_design_v001.png",
+    "fps": 24,
+    "frames": null,
+    "firstFrame": null,
+    "notes": [
+     {
+      "id": 70003,
+      "author": "Riley Park",
+      "created": "2026-10-05T15:00:00+00:00",
+      "content": "Design v001: push the colour further",
+      "replies": 0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "site": "https://your-studio.shotgrid.autodesk.com",
+  "login": "your.username",
+  "password": "your-password",
+  "project_id": 123,
+  "project_name": "My Show"
+}
